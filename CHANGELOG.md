@@ -10,6 +10,7 @@ Versioning].
 
 ## [Unreleased]
 
+- (`5e9236b`) Update dependency @typescript-eslint/parser to v8.74.0.
 - (`987d815`) Update dependency eslint to v10.15.0.
 - (`cdaf3d6`) Update dependency @typescript-eslint/parser to v8.73.0.
 
