@@ -35,7 +35,7 @@ jobs:
           persist-credentials: false
           ref: ${{ inputs.ref }}
       - name: Install Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           cache: npm
           node-version-file: .nvmrc
@@ -88,7 +88,7 @@ jobs:
           persist-credentials: false
           ref: ${{ inputs.ref }}
       - name: Install Node.js
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           cache: npm
           node-version-file: .nvmrc
