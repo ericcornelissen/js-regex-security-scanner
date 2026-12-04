@@ -146,23 +146,23 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reproducible-containers/diffoci/v0.1.8/diffoci-v0.1.8.darwin-amd64",
-      "checksum": "703BCB44C2A534187DBC5E1F1FF475D615AF6D3FDDCAE317A132C822A1B50E2E",
+      "id": "github_release/github.com/reproducible-containers/diffoci/v0.2.0/diffoci-v0.2.0.darwin-amd64",
+      "checksum": "2D8D2F92AE4A37AFAB73DDBBF617AAD389C68E06DF1C176D649282465C79BD72",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reproducible-containers/diffoci/v0.1.8/diffoci-v0.1.8.darwin-arm64",
-      "checksum": "4995B10B3B5673054201D242E5FDA0C8D0AF82F886EA52161951851726E2C07B",
+      "id": "github_release/github.com/reproducible-containers/diffoci/v0.2.0/diffoci-v0.2.0.darwin-arm64",
+      "checksum": "DF0DDB11915725FDEC347A07E8965271926B56A1D02DD2A2911CEAA07A4C9500",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reproducible-containers/diffoci/v0.1.8/diffoci-v0.1.8.linux-amd64",
-      "checksum": "01E6B50C1568C9D61C758EF6DA81869F2C26C852698D73DCA961B3617EFFE949",
+      "id": "github_release/github.com/reproducible-containers/diffoci/v0.2.0/diffoci-v0.2.0.linux-amd64",
+      "checksum": "0AFCA36A816E9C6615D36B15C589C0842D84B47D6FCCB56D2FB30AFBF1648E4A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reproducible-containers/diffoci/v0.1.8/diffoci-v0.1.8.linux-arm64",
-      "checksum": "A14C868A59C988B5F19715563F10576589C82D37A08C0D3C39F4C1AC2B1FEC4C",
+      "id": "github_release/github.com/reproducible-containers/diffoci/v0.2.0/diffoci-v0.2.0.linux-arm64",
+      "checksum": "FD2E25ED3FF2267A45656BA42753CFAA268016D4E7B480B00D01E10C1DC3E30B",
       "algorithm": "sha256"
     },
     {

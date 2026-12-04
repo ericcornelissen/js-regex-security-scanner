@@ -7,7 +7,7 @@ packages:
   - name: hadolint/hadolint@v2.15.1
   - name: koalaman/shellcheck@v0.11.0
   - name: mvdan/sh@v3.14.1
-  - name: reproducible-containers/diffoci@v0.1.8
+  - name: reproducible-containers/diffoci@v0.2.0
   - name: rhysd/actionlint@v1.7.12
   - name: sigstore/cosign@v3.1.6
   - name: wasilibs/go-yamllint@v1.38.0
