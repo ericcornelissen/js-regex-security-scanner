@@ -10,6 +10,10 @@ Versioning].
 
 ## [Unreleased]
 
+- _No changes yet_
+
+## [0.5.11] - 2026-12-05
+
 - (`2be5307`) Update docker.io/node Docker tag to v26.14.0.
 - (`51b5244`) Bump `cross-spawn` and `minimatch`.
 - (`5e9236b`) Update dependency @typescript-eslint/parser to v8.74.0.
