@@ -21,6 +21,8 @@ SBOM_SPDX_FILE:=sbom-spdx.json
 SBOM_SYFT_FILE:=sbom-syft.json
 VULN_FILE:=vulns.json
 
+SHELLCHECK_OPTS='--enable=avoid-negated-conditions --enable=avoid-nullary-conditions --enable=check-extra-masked-returns --enable=check-set-e-suppressed --enable=check-unassigned-uppercase --enable=deprecate-which --enable=quote-safe-variables --enable=require-double-brackets --enable=require-double-equals --enable=require-variable-braces --enable=useless-use-of-cat'
+
 .PHONY: default
 default: help
 
@@ -102,7 +104,7 @@ init: $(NODE_MODULES) ## Initialize the project dependencies
 check: check-ci check-formatting check-image check-licenses check-md check-secrets check-sh check-yml ## Lint the project
 
 check-ci: $(TOOLING) ## Check the Continuous Integration configuration files
-	@SHELLCHECK_OPTS='--enable=avoid-nullary-conditions --enable=deprecate-which --enable=quote-safe-variables --enable=require-variable-braces --enable=useless-use-of-cat' \
+	@SHELLCHECK_OPTS=$(SHELLCHECK_OPTS) \
 		actionlint
 
 check-formatting: check-formatting-js check-formatting-md check-formatting-sh ## Check the formatting
@@ -165,7 +167,8 @@ check-secrets: $(NODE_MODULES) ## Check for leaking secrets
 		"**/*"
 
 check-sh: $(TOOLING) ## Check the shell scripts
-	@shellcheck \
+	@SHELLCHECK_OPTS=$(SHELLCHECK_OPTS) \
+		shellcheck \
 		./*.sh
 
 check-yml: $(TOOLING) ## Check the YAML files
