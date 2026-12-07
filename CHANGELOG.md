@@ -10,7 +10,7 @@ Versioning].
 
 ## [Unreleased]
 
-- _No changes yet_
+- (`f3c8efe`) Update dependency eslint to v10.16.0.
 
 ## [0.5.11] - 2026-12-05
 
