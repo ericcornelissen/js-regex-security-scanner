@@ -1,4 +1,4 @@
-name: Changelog
+name: Commands
 on:
   issue_comment:
     types:
@@ -8,7 +8,7 @@ permissions: read-all
 
 jobs:
   add-to-changelog:
-    name: Add specific commit
+    name: Add to changelog
     runs-on: ubuntu-26.04
     if: |
       github.event.issue.pull_request &&
@@ -66,4 +66,50 @@ jobs:
 
           git add 'CHANGELOG.md'
           git commit --message 'Update the CHANGELOG.md'
+          git push 'origin' "HEAD:${BRANCH}"
+  update-snapshots:
+    name: Update snapshots
+    runs-on: ubuntu-26.04
+    if: |
+      github.event.issue.pull_request &&
+      github.event.comment.user.login == 'ericcornelissen' &&
+      github.event.comment.body == '/update-snapshots'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7.0.0
+        with:
+          persist-credentials: false
+          ref: refs/pull/${{ github.event.issue.number }}/head
+      - name: Create token to push commit
+        uses: actions/create-github-app-token@v3.4.0
+        id: automation-token
+        with:
+          client-id: ${{ secrets.AUTOMATION_ID }}
+          permission-contents: write # To push a commit
+          permission-pull-requests: read
+          private-key: ${{ secrets.AUTOMATION_PRIVATE_KEY }}
+      - name: Determine branch
+        id: pr
+        env:
+          GH_TOKEN: ${{ steps.automation-token.outputs.token }}
+          PR_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          BRANCH=$(gh pr view "${PR_NUMBER}" --json headRefName --jq '.headRefName')
+          echo "branch=${BRANCH}" >>"${GITHUB_OUTPUT}"
+      - name: Update the test snapshots
+        run: |
+          make update-test-snapshots
+      - name: Create commit
+        env:
+          BRANCH: ${{ steps.pr.outputs.branch }}
+          GH_TOKEN: ${{ steps.automation-token.outputs.token }}
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          git remote set-url 'origin' "https://x-access-token:${GH_TOKEN}@github.com/${REPOSITORY}"
+
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+
+          git add tests/*.snapshot
+          git commit --message 'Update the test snapshots'
           git push 'origin' "HEAD:${BRANCH}"
