@@ -18,9 +18,6 @@ workflows:
         - 'actions/setup-node@v7.2.0'
         - 'aquaproj/aqua-installer@v4.1.1'
         - 'peter-evans/create-pull-request@v8.1.3'
-    '.github/workflows/changelog.yml':
-        - 'actions/checkout@v7.0.0'
-        - 'actions/create-github-app-token@v3.4.0'
     '.github/workflows/check.yml':
         - 'actions/checkout@v7.0.0'
         - 'actions/setup-node@v7.2.0'
@@ -29,6 +26,9 @@ workflows:
         - 'bridgecrewio/checkov-action@v12.3142.0'
         - 'github/codeql-action@v4.35.1'
         - 'zizmorcore/zizmor-action@v0.9.0'
+    '.github/workflows/commands.yml':
+        - 'actions/checkout@v7.0.0'
+        - 'actions/create-github-app-token@v3.4.0'
     '.github/workflows/nightly.yml':
         - 'actions/checkout@v7.0.0'
         - 'actions/upload-artifact@v7.0.0'
