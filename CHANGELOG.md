@@ -10,6 +10,7 @@ Versioning].
 
 ## [Unreleased]
 
+- (`ce1dda4`) Update docker.io/node Docker tag to v26.15.0.
 - (`f3c8efe`) Update dependency eslint to v10.16.0.
 
 ## [0.5.11] - 2026-12-05
