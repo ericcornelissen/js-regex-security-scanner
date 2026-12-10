@@ -10,6 +10,7 @@ Versioning].
 
 ## [Unreleased]
 
+- (`b9699a8`) Update dependency @typescript-eslint/parser to v8.75.0.
 - (`ce1dda4`) Update docker.io/node Docker tag to v26.15.0.
 - (`f3c8efe`) Update dependency eslint to v10.16.0.
 
