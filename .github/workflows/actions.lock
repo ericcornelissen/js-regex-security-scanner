@@ -24,7 +24,7 @@ workflows:
         - 'aquaproj/aqua-installer@v4.1.1'
         - 'boostsecurityio/poutine-action@v1.1.4'
         - 'bridgecrewio/checkov-action@v12.3142.0'
-        - 'github/codeql-action@v4.35.1'
+        - 'github/codeql-action@v4.39.6'
         - 'zizmorcore/zizmor-action@v0.9.0'
     '.github/workflows/commands.yml':
         - 'actions/checkout@v7.0.0'
@@ -105,9 +105,9 @@ dependencies:
         commit: 'sha1-33d7b85da1a04171e211befe2c739303b9a4c066'
         owner_id: 9919
         repo_id: 259445878
-    'github/codeql-action@v4.35.1':
-        ref: 'v4.35.1'
-        commit: 'sha1-c10b8064de6f491fea524254123dbe5e09572f13'
+    'github/codeql-action@v4.39.6':
+        ref: 'v4.39.6'
+        commit: 'sha1-819595899d1cfe1cc8699600736abce75d59edb3'
         owner_id: 9919
         repo_id: 259445878
     'peter-evans/create-pull-request@v8.1.3':
