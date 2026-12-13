@@ -40,14 +40,14 @@ you can use `ghcr.io/ericcornelissen/js-re-scan` instead.
 ### SARIF
 
 It is possible to get a report in SARIF format for programmatic consuption of
-the scan results. Simply use the `--sarif` and `--output-file` options:
+the scan results. Simply use the `--sarif` options:
 
 <!-- doctest:ignore -->
 
 ```shell
 docker run --rm -v $(pwd):/project:ro  \
   docker.io/ericornelissen/js-re-scan:latest  \
-  --sarif --output-file js-re-scan.sarif
+  --sarif >js-re-scan.sarif
 ```
 
 ### Ignore patterns
@@ -80,6 +80,47 @@ The scanner has the following exit codes.
 - Ignore generated code based on standard file and folder patterns.
 - Ignore tests based on standard file and folder patterns.
 - Scan documentation.
+
+## Integrations
+
+### GitHub
+
+To integration with GitHub, add a [GitHub Actions] workflow similar to the one
+below to your project. It checks out your code, runs the scanner, and uploads
+the results to [GitHub Code Scanning]. Mind the open TODOs.
+
+It is also an option to omit the last step, in which case you should also
+remove `--sarif >js-re-scan.sarif` and the `security-events` permission.
+
+<!-- doctest:ignore -->
+
+```yaml
+name: SAST
+on:
+  push: ~
+
+permissions: read-all
+
+jobs:
+  js-re-scan:
+    name: Regular Expressions
+    runs-on: ubuntu-26.04
+    permissions:
+      security-events: write # To upload SARIF results
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7 # TODO(pin me)
+      - name: Scan
+        run: |
+          docker run --rm -v $(pwd):/project:ro \
+            docker.io/ericornelissen/js-re-scan:latest \
+            --sarif >js-re-scan.sarif
+      - name: Upload js-re-scan report to GitHub
+        uses: github/codeql-action/upload-sarif@v4 # TODO(pin me)
+        if: failure() || success()
+        with:
+          sarif_file: js-re-scan.sarif
+```
 
 ## Trophies
 
@@ -223,6 +264,8 @@ how to improve the documentation.
 [docker]: https://www.docker.com/
 [eslint]: https://eslint.org/
 [eslint-plugin-regexp]: https://github.com/ota-meshi/eslint-plugin-regexp
+[github actions]: https://docs.github.com/en/actions
+[github code scanning]: https://docs.github.com/en/code-security/concepts/code-scanning/code-scanning
 [github container registry]: https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry
 [license]: ./LICENSE
 [make]: https://www.gnu.org/software/make/
