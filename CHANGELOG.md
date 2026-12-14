@@ -10,6 +10,10 @@ Versioning].
 
 ## [Unreleased]
 
+- _No changes yet_
+
+## [0.5.12] - 2026-12-14
+
 - (`6da0994`) Update dependency @eslint/markdown to v9.
 - (`8795458`) Update dependency eslint to v10.17.0.
 - (`b9699a8`) Update dependency @typescript-eslint/parser to v8.75.0.
