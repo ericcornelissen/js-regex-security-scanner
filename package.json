@@ -6,7 +6,7 @@
     "npm": ">=8.1.2"
   },
   "dependencies": {
-    "@eslint/markdown": "8.0.3",
+    "@eslint/markdown": "9.0.0",
     "@typescript-eslint/parser": "8.75.0",
     "eslint": "10.17.0",
     "eslint-plugin-regexp": "3.3.3",

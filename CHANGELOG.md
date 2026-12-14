@@ -10,6 +10,7 @@ Versioning].
 
 ## [Unreleased]
 
+- (`6da0994`) Update dependency @eslint/markdown to v9.
 - (`8795458`) Update dependency eslint to v10.17.0.
 - (`b9699a8`) Update dependency @typescript-eslint/parser to v8.75.0.
 - (`ce1dda4`) Update docker.io/node Docker tag to v26.15.0.
