@@ -25,6 +25,8 @@ ignore:
     vex-justification: vulnerable_code_not_in_execute_path
   - vulnerability: CVE-2026-140044
     vex-justification: vulnerable_code_not_in_execute_path
+  - vulnerability: CVE-2026-143945
+    vex-justification: component_fixed
 
   # Ignore all OpenSSL vulnerabilities. At worst this only affects the build.
   - package:
