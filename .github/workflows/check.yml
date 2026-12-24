@@ -76,7 +76,7 @@ jobs:
           output_file_path: console,results.sarif
           output_format: cli,sarif
       - name: Upload Checkov report to GitHub
-        uses: github/codeql-action/upload-sarif@v4.35.1
+        uses: github/codeql-action/upload-sarif@v4.39.7
         if: ${{ failure() || success() }}
         with:
           sarif_file: results.sarif
@@ -91,12 +91,12 @@ jobs:
         with:
           persist-credentials: false
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@v4.35.1
+        uses: github/codeql-action/init@v4.39.7
         with:
           config-file: ./.github/codeql.yml
           languages: actions
       - name: Perform CodeQL analysis
-        uses: github/codeql-action/analyze@v4.35.1
+        uses: github/codeql-action/analyze@v4.39.7
   licenses:
     name: Licenses
     runs-on: ubuntu-26.04
@@ -135,7 +135,7 @@ jobs:
       - name: Run Poutine
         uses: boostsecurityio/poutine-action@v1.1.4
       - name: Upload Poutine report to GitHub
-        uses: github/codeql-action/upload-sarif@v4.35.1
+        uses: github/codeql-action/upload-sarif@v4.39.7
         if: ${{ failure() || success() }}
         with:
           sarif_file: results.sarif
@@ -154,7 +154,7 @@ jobs:
       - name: Perform Semgrep analysis
         run: semgrep --sarif --output semgrep.sarif
       - name: Upload Semgrep report to GitHub
-        uses: github/codeql-action/upload-sarif@v4.35.1
+        uses: github/codeql-action/upload-sarif@v4.39.7
         if: ${{ failure() || success() }}
         with:
           sarif_file: semgrep.sarif
