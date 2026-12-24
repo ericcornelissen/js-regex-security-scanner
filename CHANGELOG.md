@@ -10,6 +10,10 @@ Versioning].
 
 ## [Unreleased]
 
+- _No changes yet_
+
+## [0.5.13] - 2026-12-24
+
 - (`5de48ec`) Update dependency @typescript-eslint/parser to v8.76.0.
 - (`c0d0153`) Bump Node.js from v26.15.0 to v26.15.1.
 - (`c0d0153`) Bump Alpine from 3.24 to 3.25.
