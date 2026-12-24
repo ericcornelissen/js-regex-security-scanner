@@ -6,5 +6,12 @@
 				"#ignore": "tracked in https://github.com/OWASP/cve-lite-cli/issues/1237"
 			}
 		}
-	}
+	},
+  "+": {
+    "glob@v13": {
+      "#ignore": "low to no impact, updates needs to propagate across the ecosystem",
+      "#expire": "2027-06-01",
+      "#scope": ["dev"]
+    }
+  }
 }

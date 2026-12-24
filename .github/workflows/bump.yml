@@ -1,7 +1,7 @@
 name: Bump
 on:
   schedule:
-    - cron: 0 1 * * 1
+    - cron: 0 1 1 * *
   workflow_dispatch: ~
 
 permissions: read-all
@@ -62,7 +62,7 @@ jobs:
       - name: Install tooling
         uses: aquaproj/aqua-installer@v4.1.1
         with:
-          aqua_version: v2.66.1
+          aqua_version: v2.66.6
       - name: Update tooling
         run: |
           aqua update
