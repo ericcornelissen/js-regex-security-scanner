@@ -39,12 +39,18 @@ jobs:
           permission-actions: write # To trigger another workflow
           permission-contents: read
           private-key: ${{ secrets.AUTOMATION_PRIVATE_KEY }}
-      - name: Trigger new release if main is clean
+      - name: Check for known vulnerabilities
         env:
-          ARGS: --omit dev
+          ARGS: --prod-only
+        run: |
+          make audit-vulnerabilities
+      - name: Check for known deprecations
+        env:
+          ARGS: --omit=dev
+        run: |
+          make audit-deprecations
+      - name: Trigger a new release
+        env:
           GH_TOKEN: ${{ steps.automation-token.outputs.token }}
         run: |
-          make audit-deprecations-npm
-          make audit-vulnerabilities-image
-          make audit-vulnerabilities-npm
           gh workflow run release.yml --raw-field update_type=patch
