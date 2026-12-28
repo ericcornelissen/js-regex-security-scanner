@@ -15,7 +15,7 @@
   "devDependencies": {
     "cve-lite-cli": "1.38.0",
     "depreman": "0.4.0",
-    "licensee": "12.0.2",
+    "licensee": "13.0.0",
     "markdownlint-cli": "0.50.0",
     "prettier": "3.9.8",
     "secretlint": "14.1.0"
