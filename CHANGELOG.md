@@ -10,7 +10,7 @@ Versioning].
 
 ## [Unreleased]
 
-- _No changes yet_
+- (`a7864a9`) Update dependency @typescript-eslint/parser to v8.79.0.
 
 ## [0.5.14] - 2027-01-01
 
