@@ -39,7 +39,7 @@ you can use `ghcr.io/ericcornelissen/js-re-scan` instead.
 
 ### SARIF
 
-It is possible to get a report in SARIF format for programmatic consuption of
+It is possible to get a report in SARIF format for programmatic consumption of
 the scan results. Simply use the `--sarif` options:
 
 <!-- doctest:ignore -->
@@ -85,7 +85,7 @@ The scanner has the following exit codes.
 
 ### GitHub
 
-To integration with GitHub, add a [GitHub Actions] workflow similar to the one
+To integrate with GitHub, add a [GitHub Actions] workflow similar to the one
 below to your project. It checks out your code, runs the scanner, and uploads
 the results to [GitHub Code Scanning]. Mind the open TODOs.
 
@@ -229,11 +229,11 @@ make build ENGINE=docker
 ## Philosophy
 
 This scanner aims to provide developers with a tool to find vulnerable regular
-expression in their code. As such, the goal is to only report _true positives_.
+expressions in their code. As such, the goal is to only report _true positives_.
 The result is that all findings are relevant, but a clean report does not mean
 your project has no vulnerable regular expressions.
 
-This is contrast to tools like [redos-detector], which will find vulnerable
+This is in contrast to tools like [redos-detector], which will find vulnerable
 regular expressions this scanner won't, but also reports _false positives_. As
 it is difficult to determine if a particular report is a false positive, other
 tools are hard to use.
@@ -244,7 +244,7 @@ This scanner runs [ESLint] with the [eslint-plugin-regexp] plugin to find and
 report on regular expressions that violate rules with security implications.
 
 TypeScript support is provided by [@typescript-eslint/parser], MarkDown support
-is provided by [@eslint/markdown], SARIF support support is provided by
+is provided by [@eslint/markdown], SARIF support is provided by
 [@microsoft/eslint-formatter-sarif].
 
 ## License

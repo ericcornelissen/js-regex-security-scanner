@@ -2,7 +2,7 @@
   "type": "module",
   "private": true,
   "engines": {
-    "node": ">=18.20.5",
+    "node": ">=22.22",
     "npm": ">=8.1.2"
   },
   "dependencies": {

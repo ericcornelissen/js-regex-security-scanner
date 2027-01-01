@@ -1,4 +1,4 @@
-name: Audit
+name: Audit (dev)
 on:
   pull_request:
     paths:
@@ -54,4 +54,4 @@ jobs:
           labels: dependencies
           add-paths: package.json, package-lock.json
           branch: bump-vulnerable-dependencies
-          commit-message: Bump vulnerable dependencies
+          commit-message: Bump vulnerable dependencies with `npm audit fix`

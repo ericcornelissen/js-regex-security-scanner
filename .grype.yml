@@ -13,20 +13,16 @@ fail-on-severity: low
 ignore:
   - vulnerability: CVE-2025-60876
     vex-justification: vulnerable_code_not_in_execute_path
-  - vulnerability: CVE-2026-4738
-    vex-justification: vulnerable_code_not_in_execute_path
   - vulnerability: CVE-2026-38753
-    vex-justification: vulnerable_code_not_in_execute_path
-  - vulnerability: CVE-2026-38754
     vex-justification: vulnerable_code_not_in_execute_path
   - vulnerability: CVE-2026-38755
     vex-justification: vulnerable_code_not_in_execute_path
   - vulnerability: CVE-2026-124747
     vex-justification: vulnerable_code_not_in_execute_path
-  - vulnerability: CVE-2026-140044
+  - vulnerability: CVE-2026-157324
     vex-justification: vulnerable_code_not_in_execute_path
-  - vulnerability: CVE-2026-143945
-    vex-justification: component_fixed
+  - vulnerability: CVE-2026-157325
+    vex-justification: vulnerable_code_not_in_execute_path
 
   # Ignore all OpenSSL vulnerabilities. At worst this only affects the build.
   - package:

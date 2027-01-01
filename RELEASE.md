@@ -12,7 +12,7 @@ To release a new version follow these steps:
 
 1. [Manually trigger] the [release workflow] from the `main` branch; Use an
    update type in accordance with [Semantic Versioning]. This will create a Pull
-   Request that start the release process.
+   Request that starts the release process.
 1. Follow the instructions in the description of the created Pull Request.
 
 ## Manual Releases (Discouraged)

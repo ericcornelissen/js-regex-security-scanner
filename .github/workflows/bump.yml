@@ -42,7 +42,7 @@ jobs:
           labels: dependencies
           add-paths: package.json, package-lock.json
           branch: bump-transitive-npm-dependencies
-          commit-message: Bump transitive dependencies
+          commit-message: Bump transitive dependencies with `npm update`
   tooling:
     name: aqua.yml
     runs-on: ubuntu-26.04
@@ -76,4 +76,4 @@ jobs:
           labels: dependencies
           add-paths: aqua.yml, aqua-checksums.json
           branch: bump-tool-dependencies
-          commit-message: Bump tools with aqua
+          commit-message: Bump tool dependencies with aqua
