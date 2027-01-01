@@ -16,7 +16,7 @@ FROM docker.io/node:26.15.1-alpine3.25@sha256:5f34ae846dc28d3666d2929d94301a3cf7
 
 LABEL org.opencontainers.image.title="js-regex-security-scanner" \
 	org.opencontainers.image.description="A static analyzer to scan JavaScript code for problematic regular expressions." \
-	org.opencontainers.image.version="0.5.12" \
+	org.opencontainers.image.version="0.5.13" \
 	org.opencontainers.image.licenses="Apache-2.0" \
 	org.opencontainers.image.source="https://github.com/ericcornelissen/js-regex-security-scanner"
 
