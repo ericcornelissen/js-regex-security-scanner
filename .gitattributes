@@ -4,4 +4,5 @@
 
 # don't diff machine generated files
 *.snapshot -diff
+actions.lock -diff
 package-lock.json -diff

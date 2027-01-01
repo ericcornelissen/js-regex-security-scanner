@@ -2,16 +2,16 @@
 	"cve-lite-cli@^1.38.0": {
 		"*": {
 			"prebuild-install@7.1.3": {
-				"#expire": "2027-01-01",
+				"#expire": "2027-06-01",
 				"#ignore": "tracked in https://github.com/OWASP/cve-lite-cli/issues/1237"
 			}
 		}
 	},
-  "+": {
-    "glob@v13": {
-      "#ignore": "low to no impact, updates needs to propagate across the ecosystem",
-      "#expire": "2027-06-01",
-      "#scope": ["dev"]
-    }
-  }
+	"+": {
+		"glob@v13": {
+			"#ignore": "low to no impact, updates needs to propagate across the ecosystem",
+			"#expire": "2027-06-01",
+			"#scope": ["dev"]
+		}
+	}
 }
