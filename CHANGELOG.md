@@ -10,6 +10,10 @@ Versioning].
 
 ## [Unreleased]
 
+- _No changes yet_
+
+## [0.5.14] - 2027-01-01
+
 - (`52115f9`) Update dependency @eslint/markdown to v9.1.0.
 
 ## [0.5.13] - 2026-12-24
